@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Distribution / logs
+dist/
+build/
+*.egg-info/
+*.html
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Model files (large pickle files)
+*.pkl
+*.pickle
+
+# CSV data files (large datasets)
+*.csv
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Streamlit
+.st_reload
+
+# Environment variables
+.env
+
+# Local host config
+localhost:8501
+
+# IDE specific
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

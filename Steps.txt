@@ -1,0 +1,7 @@
+Step - 1 : RUN the app.py file as "streamlit run app.py" in terminal or desired code editor.
+
+Step - 2 : Then it redirects to browser and opens the interface.
+
+Step - 3 : Paste the News article Headline or News itself in the Textbox.
+
+Step - 4 : Then select the desired Model.
